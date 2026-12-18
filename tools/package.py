@@ -44,14 +44,17 @@ files += sorted((root / "tools").glob("*.py")) + [root / "tools/gallery.html"]
 files += sorted((root / "docs").glob("*.webp"))
 files += [root / "gnm_face" / name for name in source_files]
 members = {p.relative_to(root).as_posix(): p for p in files}
-# In the portable kit, the four download links point to the bundled files.
+# Link to the included files when reading the guide offline.
 readme = (root / "README.md").read_text(encoding="utf8")
 portable = re.sub(r"https://github\.com/[^/]+/[^/]+/raw/refs/heads/main/", "", readme)
 portable = portable.replace("Download the Blender extension · v0.1.0", "Blender extension · v0.1.0")
 portable = portable.replace("Download **`gnm_face-0.1.0.zip`** using the extension link above.",
                             "Find **`gnm_face-0.1.0.zip`** in this folder.")
-portable = portable.replace("download the offline comparison", "open the offline comparison")
-portable = portable.replace(" and open the saved HTML in a browser", " in a browser")
+portable = re.sub(
+    r"For the interactive comparison, \[download the full project ZIP\]\([^)]+\) and extract it\. Open ",
+    "For the interactive comparison, open ",
+    portable,
+)
 members.pop("README.md")
 out = root / "GNM Face Transfer - Complete Kit.zip"
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as z:

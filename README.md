@@ -28,7 +28,9 @@ Open **Shino - GNM Face.blend**. The **Face** mesh starts at neutral with 41 ori
 - For the grin above, keep **Smile** at 1.0, switch to **Controls** and drag **jaw_drop** to 0.55. Clicking another triangle would solo that key.
 - Click **Reset GNM Sliders** to return to neutral. This leaves the original keys alone.
 
-For a side-by-side viewer, [download the offline comparison](https://github.com/Into-Abyss-Studio/gnm-face-transfer/raw/refs/heads/main/Compare%20expressions.html) and open the saved HTML in a browser. For a first bake, use **examples/Shino - Base.blend**, which contains only the original keys.
+For the interactive comparison, [download the full project ZIP](https://github.com/Into-Abyss-Studio/gnm-face-transfer/archive/refs/heads/main.zip) and extract it. Open **Compare expressions.html** in a browser to switch between the front and three-quarter views or compare a pose with neutral. The ZIP includes both examples and the smaller **gnm_face-0.1.0.zip** installer.
+
+For a first bake, use **examples/Shino - Base.blend**, which contains only the original keys.
 
 ## Try your own avatar
 
