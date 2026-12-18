@@ -1,0 +1,9 @@
+* text=auto eol=lf
+# Preserve packaged source bytes on all platforms for reproducible ZIP checks.
+gnm_face/** -text
+gnm_face/*.txt whitespace=cr-at-eol,-blank-at-eof
+*.npz binary
+*.zip binary
+*.webp binary
+*.blend binary
+*.html text eol=lf

@@ -1,0 +1,20 @@
+# Local model downloads, test fixtures, preferences and build outputs
+.work/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.blend[0-9]*
+*.blend@
+*.blend
+!/Shino - GNM Face.blend
+!/examples/Shino - Base.blend
+*.fbx
+*.vrm
+*.glb
+*.unitypackage
+*.zip
+!/gnm_face-0.1.0.zip
+.DS_Store
+Thumbs.db

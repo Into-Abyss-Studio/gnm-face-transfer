@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "gnm_face"
+version = "0.1.0"
+name = "GNM Face Transfer"
+tagline = "Fit GNM expressions to an avatar and bake editable shape keys"
+maintainer = "GNM Face Transfer contributors"
+type = "add-on"
+tags = ["Animation", "Mesh", "Modeling"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+[build]
+paths_exclude_pattern = ["__pycache__/", ".*", "*.zip", "*.pyc"]

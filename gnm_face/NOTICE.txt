@@ -1,0 +1,30 @@
+GNM Face Transfer 0.1.0
+
+Independent Blender extension. No affiliation with Google, pixiv or VRChat.
+
+The Python extension code is supplied under GPL-3.0-or-later.
+See GPL-3.0-or-later.txt. The following data has separate terms.
+
+surface.npz is a modified and reduced derivative of Google GNM v4.0 OpenXR
+Head and the GNM sparse landmark definitions, under Apache License 2.0.
+Copyright 2026 Google LLC. The full license is in Apache-2.0.txt.
+
+Source code and landmark data
+https://github.com/google/GNM/tree/9873e611a3f2d6abb929a468d06880893bb2b16e
+Source model
+https://huggingface.co/google/gnm-v4/blob/e79c193317f634d9d608118cd15035fe7ed69a03/v4_0/gnm_openxr_head.npz
+Model SHA-256
+92b12b276fa9612c529ff58ff68847691ba31ec3551f498f8f7e32a5dc544229
+
+Modifications include evaluation at neutral and unit expressions, subtraction
+of neutral, selection of exterior skin, remapped triangles, omission of eye
+gaze and tongue deltas, and normalized landmark interpolation. The derived
+archive contains no trained prediction network or identity basis.
+Reference: Ploumpis et al., GNM Head, 2026. https://arxiv.org/abs/2607.23687
+
+The separate example blend file and previews use pixiv Inc.'s CC0 beta
+Sendagaya Shino. The Blender example contains converted geometry, materials,
+the restored original expression names and newly transferred shape keys.
+https://vroid.pixiv.help/hc/en-us/articles/360013482714-Sendagaya-Shino
+https://creativecommons.org/publicdomain/zero/1.0/
+The example avatar is not bundled in the extension.
